@@ -1,0 +1,94 @@
+.blocked-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.blocked-header-nav {
+  text-align: left;
+}
+
+.blocked-header h2 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.blocked-header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* List */
+.blocked-users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.blocked-user-card {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.blocked-user-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.blocked-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.blocked-user-info h4 {
+  font-size: 1.05rem;
+  color: #fff;
+}
+
+.blocked-user-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Empty Block Card */
+.empty-blocked-card {
+  padding: 4rem 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  margin: 2rem auto;
+  gap: 1.25rem;
+}
+
+.empty-blocked-icon {
+  font-size: 2.5rem;
+  color: var(--text-muted);
+}
+
+.empty-blocked-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.empty-blocked-card span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}

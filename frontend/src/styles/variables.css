@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* Fonts */
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing & Rounding */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --sidebar-width: 280px;
+  --navbar-height: 72px;
+
+  /* Community Theme Colors (Same across themes for brand consistency) */
+  --color-platonic: #3a86c8;
+  --color-situationship: #ffbe0b;
+  --color-textationship: #ff006e;
+  --color-sneakylink: #8338ec;
+  --color-microship: #3a86c8;
+  --color-purerelationship: #fb5607;
+  --color-benching: #06d6a0;
+
+  /* Status Colors */
+  --status-online: #00f5d4;
+  --status-offline: #8e8e9a;
+  --status-away: #ffbe0b;
+  --status-error: #ff5c5c;
+  --status-success: #00ea9d;
+
+  /* ==========================================
+     DEFAULT LIGHT THEME: White & Baby Pink
+     ========================================== */
+  --bg-primary: #fff8f9; /* Warm soft pinkish-white tint */
+  --bg-secondary: #ffffff; /* Clean paper white */
+  --bg-tertiary: #ffe5ec; /* Baby pink accent borders/backgrounds */
+  
+  --card-bg: rgba(255, 255, 255, 0.75);
+  --card-border: rgba(255, 92, 138, 0.12);
+  --card-hover-border: rgba(255, 59, 107, 0.35);
+
+  /* Primary Brand Colors & Gradients (Sweet baby pink-rose vibe) */
+  --primary-color: #ff5c8a; /* Bright Baby Pink */
+  --secondary-color: #ff85a1; /* Light Baby Pink */
+  --accent-color: #00f5d4; /* Teal accent */
+
+  --grad-primary: linear-gradient(135deg, #ff5c8a 0%, #ff85a1 100%);
+  --grad-primary-hover: linear-gradient(135deg, #ff477e 0%, #ff7096 100%);
+  --grad-dark: linear-gradient(180deg, #ffffff 0%, #fff0f3 100%);
+  --grad-glow: 0 8px 32px 0 rgba(255, 92, 138, 0.12);
+  --grad-glow-purple: 0 8px 32px 0 rgba(255, 133, 161, 0.15);
+
+  /* Typography Colors */
+  --text-primary: #2d2c38; /* Soft charcoal */
+  --text-secondary: #6c6985; /* Slate grey */
+  --text-muted: #a6a2c2; /* Muted lavender grey */
+  --text-heading: var(--primary-color); /* Pink in light mode */
+}
+
+/* ==========================================
+   SYSTEM DARK THEME OVERRIDE (System Dark Mode)
+   ========================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #12121e;
+    --bg-tertiary: #1a1a2e;
+    
+    --card-bg: rgba(20, 20, 35, 0.65);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --card-hover-border: rgba(255, 59, 107, 0.3);
+
+    /* Primary Brand Colors & Gradients */
+    --primary-color: #ff3b6b; /* Magenta-pink connection rose */
+    --secondary-color: #7b2cbf; /* Purple glow */
+    --accent-color: #00f5d4;
+
+    --grad-primary: linear-gradient(135deg, #ff3b6b 0%, #7b2cbf 100%);
+    --grad-primary-hover: linear-gradient(135deg, #ff577f 0%, #9d4edd 100%);
+    --grad-dark: linear-gradient(180deg, #121220 0%, #08080c 100%);
+    --grad-glow: 0 8px 32px 0 rgba(255, 59, 107, 0.15);
+    --grad-glow-purple: 0 8px 32px 0 rgba(123, 44, 191, 0.2);
+
+    /* Typography Colors */
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3c6;
+    --text-muted: #6e6e80;
+    --text-heading: #ffffff; /* White in dark mode */
+    
+    --status-offline: #4e4e5a;
+  }
+}
+
+/* Base resets & classes */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism utility class */
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  transition: background var(--transition-normal), border var(--transition-normal);
+}
+
+.glass-interactive {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+}
+
+.glass-interactive:hover {
+  border-color: var(--card-hover-border);
+  transform: translateY(-2px);
+  box-shadow: var(--grad-glow);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

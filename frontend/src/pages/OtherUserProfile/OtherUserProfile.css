@@ -1,0 +1,185 @@
+.other-profile-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.profile-nav-back {
+  text-align: left;
+}
+
+.profile-name-header-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.self-profile-tag {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  border: 1px solid var(--card-border);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+/* Connect Dropdown Box */
+.profile-connect-dropdown-box {
+  width: 100%;
+}
+
+.no-common-comm-alert {
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 190, 11, 0.08);
+  border: 1px solid rgba(255, 190, 11, 0.15);
+  color: var(--status-away);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.connect-action-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.connect-prompt-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.connect-comm-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Community groups label */
+.comm-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.comm-group-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.other-badge-item {
+  opacity: 0.85;
+}
+
+/* Mutual Interests Highlight */
+.mutual-highlight {
+  background: rgba(255, 59, 107, 0.08) !important;
+  border-color: rgba(255, 59, 107, 0.2) !important;
+  color: var(--primary-color) !important;
+  font-weight: 600 !important;
+}
+
+/* Interactions column in banner */
+.profile-interaction-actions {
+  margin-left: auto;
+}
+
+@media (max-width: 768px) {
+  .profile-interaction-actions {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+.profile-accept-reject-row {
+  display: flex;
+  gap: 8px;
+}
+
+.profile-accept-reject-row button {
+  flex: 1;
+}
+
+/* Safety Action tools */
+.profile-safety-actions {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: flex-start;
+}
+
+.border-top {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 2rem;
+}
+
+.safety-btn {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.error-text {
+  color: var(--status-error);
+}
+
+.error-text:hover {
+  color: #ff3b3b !important;
+  background: rgba(255, 92, 92, 0.05) !important;
+}
+
+.warning-text {
+  color: var(--status-away);
+}
+
+.warning-text:hover {
+  color: #ffbe0b !important;
+  background: rgba(255, 190, 11, 0.05) !important;
+}
+
+/* Report Form */
+.report-user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.report-disclaimer {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.report-form-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.error-bg {
+  background: var(--status-error);
+  color: #fff;
+}
+
+.error-bg:hover {
+  background: #ff3b3b;
+}
+
+.profile-error-page {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.profile-error-page h3 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+}

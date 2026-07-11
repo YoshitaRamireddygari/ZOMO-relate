@@ -1,0 +1,207 @@
+.settings-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.settings-header h2 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.settings-header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Grids layout */
+.settings-grid-layout {
+  display: flex;
+  gap: 2rem;
+  text-align: left;
+}
+
+@media (max-width: 968px) {
+  .settings-grid-layout {
+    flex-direction: column;
+  }
+}
+
+.settings-menu-panel {
+  flex: 1;
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: fit-content;
+}
+
+.settings-menu-panel h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+}
+
+.settings-forms-panel {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Row items link list */
+.settings-links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-row-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: var(--text-secondary);
+}
+
+.settings-row-item:hover {
+  background: rgba(255, 255, 255, 0.03);
+  color: #fff;
+}
+
+.settings-row-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.settings-row-icon {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+}
+
+.settings-row-item:hover .settings-row-icon {
+  color: var(--primary-color);
+}
+
+.settings-row-left h5 {
+  font-size: 0.95rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.settings-row-left span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Sections cards forms */
+.settings-section-card {
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.settings-section-card h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 10px;
+}
+
+.settings-change-password-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Danger Zone Card */
+.danger-zone-card {
+  border-color: rgba(255, 92, 92, 0.15);
+}
+
+.danger-zone-card h3 {
+  color: var(--status-error);
+  border-bottom-color: rgba(255, 92, 92, 0.1);
+}
+
+.danger-zone-card p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.delete-btn-danger {
+  background: rgba(255, 92, 92, 0.1);
+  color: var(--status-error);
+  border: 1px solid rgba(255, 92, 92, 0.2);
+}
+
+.delete-btn-danger:hover {
+  background: var(--status-error);
+  color: #fff;
+  box-shadow: 0 5px 15px rgba(255, 92, 92, 0.3);
+}
+
+/* Delete Confirm Box */
+.delete-account-confirm-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.25rem;
+}
+
+.delete-warning-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 92, 92, 0.1);
+  color: var(--status-error);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  box-shadow: 0 0 15px rgba(255, 92, 92, 0.2);
+}
+
+.delete-account-confirm-box h4 {
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.delete-account-confirm-box p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.delete-modal-actions {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.delete-modal-actions button {
+  flex: 1;
+}
+
+.delete-confirm-btn {
+  background: var(--status-error);
+  color: #fff;
+}
+
+.delete-confirm-btn:hover {
+  background: #ff3b3b;
+}

@@ -1,0 +1,147 @@
+.reports-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.reports-header-nav {
+  text-align: left;
+}
+
+.reports-header h2 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.reports-header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* List Container */
+.reports-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.report-log-item {
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+  border: 1px solid rgba(255, 92, 92, 0.05);
+}
+
+.report-log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 8px;
+}
+
+.reported-user-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.report-alert-icon {
+  color: var(--status-away);
+}
+
+.reported-user-meta h4 {
+  font-size: 1rem;
+  color: #fff;
+}
+
+.reported-fullname {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.report-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.report-log-body h5 {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.report-log-body p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  white-space: pre-line;
+}
+
+.report-log-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  padding-top: 10px;
+  margin-top: 4px;
+}
+
+.status-label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.status-badge-pending {
+  background: rgba(255, 190, 11, 0.1);
+  color: var(--status-away);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* Empty Reports Card */
+.empty-reports-card {
+  padding: 4rem 2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  margin: 2rem auto;
+  gap: 1.25rem;
+}
+
+.empty-reports-icon {
+  font-size: 2.5rem;
+  color: var(--text-muted);
+}
+
+.empty-reports-card p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.empty-reports-card span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}

@@ -1,0 +1,138 @@
+.edit-profile-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.edit-profile-nav {
+  text-align: left;
+}
+
+.edit-profile-card {
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: left;
+}
+
+@media (max-width: 576px) {
+  .edit-profile-card {
+    padding: 1.5rem;
+  }
+}
+
+.edit-profile-card h2 {
+  font-size: 2rem;
+  color: #fff;
+}
+
+.edit-profile-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-top: -12px;
+}
+
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 576px) {
+  .form-row-two {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Sections Block */
+.edit-section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 1.5rem;
+}
+
+.edit-section-block h3 {
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.edit-block-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Communities checkbox layout */
+.edit-communities-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.community-checkbox-card {
+  display: flex;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  align-items: flex-start;
+  gap: 14px;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+.community-checkbox-card input[type="checkbox"] {
+  margin-top: 4px;
+  cursor: pointer;
+  accent-color: var(--primary-color);
+}
+
+.community-checkbox-card.checked {
+  border-color: var(--comm-color);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.checkbox-card-content {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.checkbox-emoji {
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox-text-details h5 {
+  font-size: 0.95rem;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.checkbox-text-details p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.submit-save-btn {
+  margin-top: 1.5rem;
+  padding: 1rem 2rem;
+}

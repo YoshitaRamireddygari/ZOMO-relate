@@ -1,0 +1,133 @@
+.connections-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.connections-header h2 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.connections-header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Connections Grid */
+.connections-grid-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.connection-item-card {
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.conn-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.conn-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.conn-card-info h4 {
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.conn-card-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.conn-card-bio {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 38px;
+}
+
+.conn-card-community {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.conn-comm-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.conn-card-actions {
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  padding-top: 12px;
+}
+
+.conn-card-actions button {
+  flex: 1;
+}
+
+/* Empty State Card */
+.empty-connections-card {
+  padding: 4rem 2rem;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 500px;
+  margin: 2rem auto;
+  gap: 1.25rem;
+}
+
+.empty-heart-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255, 59, 107, 0.08);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: var(--grad-glow);
+}
+
+.empty-connections-card h3 {
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+.empty-connections-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.empty-connections-card button {
+  margin-top: 8px;
+}
